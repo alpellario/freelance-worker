@@ -1,0 +1,10 @@
+node_modules
+.env
+*.log
+*.json
+!package.json
+!package-lock.json
+bids.json
+matches.json
+active_projects.json
+.seen_projects.json
